@@ -19,3 +19,6 @@
 1.4  CONVERSIONES DE UNIDADES MÉTRICAS <p>
 ![image](https://user-images.githubusercontent.com/105696051/168848609-fbd20923-d9b9-4187-8088-2c9b634eb883.png) </p>
 ### 2. VOLTAJE, CORRIENTE Y RESISTENCIA
+2.1  ESTRUCTURA ATÓMICA <p>
+![image](https://user-images.githubusercontent.com/105696051/168870365-2a9916d9-ab5b-4607-a81f-09cebedbf492.png) </p>
+
