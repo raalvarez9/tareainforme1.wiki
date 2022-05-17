@@ -18,4 +18,4 @@
 ![image](https://user-images.githubusercontent.com/105696051/168848427-37665a76-d075-46c1-8654-74c0828933f0.png) </p>
 1.4  CONVERSIONES DE UNIDADES MÉTRICAS <p>
 ![image](https://user-images.githubusercontent.com/105696051/168848609-fbd20923-d9b9-4187-8088-2c9b634eb883.png) </p>
-
+### 2. VOLTAJE, CORRIENTE Y RESISTENCIA
