@@ -21,6 +21,9 @@
 ### 2. VOLTAJE, CORRIENTE Y RESISTENCIA
 2.1  ESTRUCTURA ATÓMICA <p>
 ![image](https://user-images.githubusercontent.com/105696051/168870365-2a9916d9-ab5b-4607-a81f-09cebedbf492.png) </p>
+2.2. CARGA ELÉCTRICA <p>
+![image](https://user-images.githubusercontent.com/105696051/169339470-28696217-5b2b-4c00-bf3c-d51c46fa592c.png) </p>
+
 ## 3. EXPLICACIÓN Y RESOLUCIÓN DE EJERCICIOS O PROBLEMAS
 ## 4. VIDEO
 ## 5. CONCLUSIONES
