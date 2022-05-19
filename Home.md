@@ -9,7 +9,7 @@
 * Practicar procedimientos de seguridad.
 
 ## 2. MARCO TEÓRICO
-### 1. CANTIDADES Y UNIDADES
+### 1. CANTIDADES Y UNIDADES (CAPÍTULO 1)
 
 ![imagen_2022-05-17_101633878](https://user-images.githubusercontent.com/105696051/168846760-2a2144ff-5958-48e9-96ba-ea2edfeed41f.png) 
 
@@ -18,7 +18,7 @@
 ![image](https://user-images.githubusercontent.com/105696051/168848427-37665a76-d075-46c1-8654-74c0828933f0.png) 
 
 ![image](https://user-images.githubusercontent.com/105696051/168848609-fbd20923-d9b9-4187-8088-2c9b634eb883.png) 
-### 2. VOLTAJE, CORRIENTE Y RESISTENCIA
+### 2. VOLTAJE, CORRIENTE Y RESISTENCIA (CAPÍTULO 2)
 
 ![image](https://user-images.githubusercontent.com/105696051/168870365-2a9916d9-ab5b-4607-a81f-09cebedbf492.png) 
 
