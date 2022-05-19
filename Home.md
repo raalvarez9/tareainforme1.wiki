@@ -45,37 +45,37 @@
 <p>c) 1.0 * 10^1: Recorriendo 1 unidad hacia la derecha= 10
 
 8. Exprese cada numero de los siguientes como un numero decimal regular:
-<p>a) 4.5 * 10^(-6): Recorriendo 6 unidades hacia la izquierda= 0.0000045
-<p>b) 8 * 10^(-9): Recorriendo 9 unidades hacia la izquierda= 0.000000008
-<p>c) 4.0 * 10^(-12): Recorriendo 12 unidades hacia la izquierda= 0.000000000004
+<p>a) 4.5 * 10^(-6):  0.0000045
+<p>b) 8 * 10^(-9):  0.000000008
+<p>c) 4.0 * 10^(-12):  0.000000000004
 
 10. Efectúe las siguientes sustracciones:
-<p>a) (3.210^12) - (1.110^12): Factorizando se obtiene (3.2 - 1.1)*(10^12) = 2.1 * 10^12
+<p>a) (3.210^12) - (1.110^12):  (3.2 - 1.1)*(10^12) = 2.1 * 10^12
 <p>b) (2.610^8) - (1.310^7): Se debe obtener el mismo exponente en la base 10, entonces: (1.310^7) * (10^1)= 0.1310^8
 Efectuando la factorización se obtiene (2.6 - 0.13)(10^8)= 2.4710^8
 <p>c) (1.510^(-12)) - (810^(-13)): Se debe obtener el mismo exponente en la base 10, entonces: (1.510^(-12)) * (10^(-1))= 1510^(-13)
 Efectuando la factorización se obtiene (15-8) * (10^(-13))= 7*10^(-13)
 
 12. Realice las siguientes divisiones:
-<p>a)(1.010^3) / (2.510^2): Se restan los exponentes de la base 10 y se dividen los números= 0.4 * 10^1
-<p>b)(2.510^(-6)) / (5.010^(-8)):**Se restan los exponentes de la base 10 y se dividen los números= 0.5 * 10^2
-<p>c)(4.210^8) / (210^(-5)): Se restan los exponentes de la base 10 y se dividen los números= 2.1 * 10^13
+<p>a)(1.010^3) / (2.510^2):  0.4 * 10^1
+<p>b)(2.510^(-6)) / (5.010^(-8)): 0.5 * 10^2
+<p>c)(4.210^8) / (210^(-5)):  2.1 * 10^13
 
 14. Exprese cada número en notación de ingeniería:
 
-<p>a)2.35 10^5:* El número sin decimales es= 235000
+<p>a)2.35 10^5: Sin decimales es= 235000
 Se cuenta en múltiplos de 3 de izquierda a derecha 3 unidades = 235*10^3
-<p>b)7.32 10^7:* El número sin decimales es: 73200000
+<p>b)7.32 10^7: Sin decimales es: 73200000
 Se cuenta en múltiplos de 3 de izquierda a derecha 6 unidades = 73.2*10^6
-<p>c)1.333 10^9: El número sin decimales es= 1333000000
+<p>c)1.333 10^9: Sin decimales es= 1333000000
 Se cuenta en múltiplos de 3 de izquierda a derecha 6 unidades = 1333*10^6
 
 16. Exprese cada número en notación de ingeniería:
-<p>a) 9.81 10^(-3):* El número sin decimales es= 0.00981
+<p>a) 9.81 10^(-3): Sin decimales es= 0.00981
 Se cuenta en múltiplos de 3 de izquierda a derecha 6 unidades= 9810* 10^(-6)
-<p>b) 4.82 10^(-4):* El número sin decimales es= 0.000482
+<p>b) 4.82 10^(-4): Sin decimales es= 0.000482
 Se cuenta en múltiplos de 3 de izquierda a derecha 6 unidades= 482* 10^(-6)
-<p>c) 4.38 10^(-7):* El número sin decimales es= 0.000000438
+<p>c) 4.38 10^(-7): Sin decimales es= 0.000000438
 Se cuenta en múltiplos de 3 de izquierda a derecha 9 unidades= 438* 10^(-9)
 
 18. Multiplique los números siguientes y exprese cada resultado en notación de ingeniería:
@@ -112,14 +112,14 @@ El prefijo métrico a utilizar es tera que es igual a 10^12, por lo tanto el nue
 <p>d) 10 MW:  10* 10^(6) A
 
 28. Determine lo siguiente:
-Aplicando la tabla de conversion para cada uno se obtiene.
+Aplicando la tabla de conversión para cada uno se obtiene.
 <p>a) El número de microamperes en 1 miliampere:  1*10^3 µA
 <p>b) El número de milivolts en 0.05 kilovolts:  50*10^3 mV
 <p>c) El número de megaohms en 0.02 kilohms:  2* 10^(-6) MΩ
 <p>d) El número kilowatts en 155 miliwatts:  0.155* 10^(-3) KW
 
 30. Realice las siguientes operaciones.
-<p>a) 10kΩ / (2.2kΩ + 10kΩ): Se realiza la suma entre parentesis= 2.2kΩ + 10kΩ= 12.2kΩ; Luego se procede a dividir 10 kΩ / 2.2kΩ = 4.54kΩ
+<p>a) 10kΩ / (2.2kΩ + 10kΩ): Se realiza la suma entre paréntesis= 2.2kΩ + 10kΩ= 12.2kΩ; Luego se procede a dividir 10 kΩ / 2.2kΩ = 4.54kΩ
 <p>b) 250mV / 50µV: Se convierte de mV a µV= 2.5* 10^5 µV; Luego se procede a dividir 2.5* 10^5 µV / 50µV= 5000 µV
 <p>c) 1 MW / 2kW: Se convierte de MW a kW= 110^3 kW; Luego se procede a dividir 1 10^3 kW / 2kW= ** 500 kW**
 
